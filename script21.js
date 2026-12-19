@@ -1,4 +1,4 @@
-let hafta=prompt("1-7 gacha son kriting hafta kunini bilish uchun:");
+let hafta=Number(prompt("1-7 gacha son kriting hafta kunini bilish uchun:"));
 
 switch (hafta) {
     case "1":{
